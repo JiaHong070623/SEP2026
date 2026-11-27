@@ -20,15 +20,23 @@ var products = [
 // The cart is an array saved in the browser (localStorage), so it stays after changing pages.
 
 function getCart() {
-  var saved = localStorage.getItem("cart");
-  if (saved == null) {
-    return [];            // no cart yet
+  var saved = localStorage.getItem("gamehubCart");   // own key name, so other websites do not mix with it
+  var cart = [];
+  if (saved != null) {
+    cart = JSON.parse(saved);
   }
-  return JSON.parse(saved);
+  // keep only valid items (a known product and a quantity of at least 1)
+  var cleanCart = [];
+  for (var i = 0; i < cart.length; i++) {
+    if (findProduct(cart[i].id) && cart[i].qty >= 1) {
+      cleanCart.push(cart[i]);
+    }
+  }
+  return cleanCart;
 }
 
 function saveCart(cart) {
-  localStorage.setItem("cart", JSON.stringify(cart));
+  localStorage.setItem("gamehubCart", JSON.stringify(cart));
   showCartCount();
 }
 
