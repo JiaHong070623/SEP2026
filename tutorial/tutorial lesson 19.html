@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="logo.jpeg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise Lesson 19</title>
+</head>
+<body>
+    <h1>Subject Selection Form</h1>
+    <label>select course</label>
+    <select id=course onchange=change()>
+        <option value="">Select Course</option>
+        <option value="DCS">DCS</option>
+        <option value="DIB">DIB</option>
+        <option value="DAS">DAS</option>
+    </select>
+
+    <br><br>
+
+    <label>Select Subjects:</label>
+
+    <br>
+
+    <select id="subjects">
+        <option value="">Select Subject</option>
+    </select>
+
+    <script>
+        function change(){
+            let course = document.getElementById("course").value;
+            let subjects = {
+                DCS: ["Data Structures", "Algorithms", "Operating Systems"],
+                DIB: ["Database Management", "Information Systems", "Business Intelligence"],
+                DAS: ["Data Analysis", "Statistical Methods", "Machine Learning"]
+            };
+            let subjectselect = document.getElementById("subjects");
+
+        }
+    </script>
+
+
+
+</body>
+</html>
