@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Public Library</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: white;
+            margin: 20px;
+        }
+
+        h1 {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+
+    <script>
+        function validateForm() {
+            var email = document.getElementById("email").value;
+            var phone = document.getElementById("phone").value;
+
+            if (email == "" || phone == "") {
+                alert("Please fill in all fields.");
+                return false;
+            }
+
+            if (!email.includes("@") || !email.includes(".")) {
+                alert("Invalid email address.");
+                return false;
+            }
+
+            if (!/^[0-9]{10,11}$/.test(phone)) {
+                alert("Invalid contact number.");
+                return false;
+            }
+
+            alert("Registration successful!");
+            return false;
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Welcome to Public Library</h1>
+
+    <h2>About Us</h2>
+    <p>Our library provides books and learning
+    resources to the public.</p>
+
+    <h2>Facilities</h2>
+    <ul>
+        <li>Reading rooms</li>
+        <li>Computer facilities</li>
+        <li>Free Wi-Fi</li>
+        <li>Book borrowing services</li>
+    </ul>
+
+    <h2>Search Books</h2>
+    <input type="text" placeholder="Enter title or author">
+    <button>Search</button>
+
+    <h2>Membership Registration</h2>
+    <p>Register to become a library member.</p>
+
+    <form onsubmit="return validateForm()">
+        Email Address:<br>
+        <input type="text" id="email"><br>
+
+        Contact Number:<br>
+        <input type="text" id="phone"><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <h2>Contact Us</h2>
+    <p>Email: info@library.com</p>
+    <p>Phone: 07-1234567</p>
+
+</body>
+</html>
