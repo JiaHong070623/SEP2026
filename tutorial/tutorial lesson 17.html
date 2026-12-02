@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html><head>
+<title>JavaScript</title>
+<link rel=icon href=sunflower.jpg type=image/jpg>
+<meta name=viewport content=width=device-width, initial-scale=1.0>
+
+<script>
+  function row1() {
+    alert("You clicked on row 1");
+  }
+  function bigImg(x){
+        x.style.height = "300px";
+        x.style.width = "400px";
+    }
+    function normalImg(x){
+        x.style.height = "150px";
+        x.style.width = "220px";
+
+    }
+    function changeColor(x) {
+        x.style.backgroundColor = "lightblue";
+    }
+</script>
+</head>
+<body>
+  <table border=1 style="width:100%;border-color:black;" cellpadding="50">
+    <caption>My First web table</caption>
+    <tr>
+      <th>header1</th>
+      <th>header2</th>  
+      <th>header3</th>
+      <th>header4</th>
+    </tr> 
+    <tr>
+      <td><button onclick="row1()">row1 col1</button></td>
+      <td onmouseover="bigImg(this)" onmouseout="normalImg(this)">row1 col2</td>  
+      <td onclick="bigImg(this)" onmouseout="normalImg(this)">row1 col3</td>
+      <td onclick="changeColor(this)">row1 col4</td>
+    </tr>
+    <tr>  
+      <td>row2 col1</td>
+      <td>row2 col2</td>  
+      <td>row2 col3</td>
+      <td>row2 col4</td>  
+    </tr>
+  </table>
+
+  
+
+</body></html>
+
+
+
+
+
+
