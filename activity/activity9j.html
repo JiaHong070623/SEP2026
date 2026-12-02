@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form-Text Input</title>
+        <link rel=icon href="logo.jpeg">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <style>
+        .label-cell{
+            background-color:#696969;
+            color:azure;
+        }
+    </style>    
+    </head>
+    <body topmargin="60">
+        
+        <center>
+            
+            <align="center"><h1>Personal details:</h1>
+                    
+              
+               <form>
+                <table cellpadding="10" style="background-color:powderblue;color:#696969; font-family:Verdana; width:60%;">
+                    
+
+            <tr>
+               <td class="label-cell"><label for=Iname>First Name:</label></td>
+               <td><input type=text name=fname></td>
+            </tr>
+            <td>input type=text name=fname value='Name'
+            <tr>
+               <td class="label-cell">Last name:</td>
+               <td><input type=text name=Iname></td>
+            </tr>
+
+        <tr>
+               <td class="label-cell">Gender:</td>
+               <td>
+                   <label><input type=radio name=gender value=Male> Male</label>
+                   <label><input type=radio name=gender value=Famela> Famela</label>
+               </td>
+        </tr>
+
+    <tr>
+        <td class="label-cell">choose your favourite sub:</td>
+        <td>
+            <label><input type=checkbox name=fav_sub value="dcs4103">DCS4103</label>
+            <label><input type=checkbox name=fav_sub value="dcs4103">DCS4103</label>
+            <label><input type=checkbox name=fav_sub value="dcs4103">DCS4103</label>
+            <label><input type=checkbox name=fav_sub value="dcs4103">DCS4103</label>
+        </td>
+    </tr>
+
+        <tr>
+            <td class="label-cell"><label for=address>Address:</label></td>
+            <td><textarea rows=3 cols=20 name=address></textarea></td>
+        </tr>    
+        
+
+        <tr>
+            <td class="label-cell"><label for=dob>Date of Birth:</label></td>
+            <td><input type=date name=dob></td>
+        </tr>    
+
+        <tr>
+            <td class="label-cell"><label for=loginpass>login password:</label></td>
+            <td><input type=password name=loginpass></td>
+        </tr>    
+        
+
+        <tr>
+            <td class="label-cell"><label for=course>course:</label></td>
+        <td>
+            <select>
+            <option value="0">.-list of course-</option>
+
+            <optgroup label="diploma in computer science">
+            <option value="s1">semester 1</option>
+            <option value="s2">semester 2</option>
+            <option value="s3">semester 3</option>
+            <option value="s4">semester 4</option>
+            </optgroup>
+
+
+
+            <option value="b">2</option>
+            <option value="c">3</option>
+
+        </select>
+        </td>
+        </tr>
+        </table>
+    
+
+    
+    
+            <input type=submit value=submit>
+            <input type=reset value=reset>
+
+    
+
+
+    </form>
+    </center>
+
+
+    </body>
+
+</html>
